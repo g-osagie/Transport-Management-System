@@ -4,7 +4,7 @@
 
 ### 1. Architectural Layer and Design
 
-The Babcock Keke Transportation App will adopt a **Three-Tier Architecture**. This architecture separates the application into three main layers: the Presentation, Layer and Data Layer
+The Babcock Keke Transportation App will adopt a **Three-Tier Architecture**. This architecture separates the application into three main layers: the Presentation layer, Application layer and Data Layer.
 
 #### 1. Presentation Layer
 
@@ -56,7 +56,6 @@ The reasons for choosing these technologies include:
 
 -JavaScript has a large developer community and many available libraries and development resources.
 
--Efficient Development:
-Express.js provides features for creating and organising backend routes and APIs, reducing the amount of code developers need to write from scratch.
+-Express.js provides features for creating and organising backend routes and APIs, reducing the amount of code developers need to write from scratch.
 
 Therefore, JavaScript, Node.js and Express.js are suitable choices for developing the backend of the Babcock Keke Transportation App.
