@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Coffee Shop</title>
+  <link rel="stylesheet" href="Coffee shop.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="logo"><img src="Imagesss/CAPPUCCINO.png" alt="Shop logo"
+         width="150px" height="100px" class="image"></div>
+    <nav>
+      <a href="#about" class="About"><u>𝓐𝓫𝓸𝓾𝓽</u></a>
+      <a href="#menu" class="Menu"><u>𝓜𝓮𝓷𝓾</u></a>
+      <a href="#contact" class="Contact"><u>𝓒𝓸𝓷𝓽𝓪𝓬𝓽</u></a>
+    </nav>
+    <button class="cart-btn" onclick="toggleCart()">
+      🛒 𝓒𝓪𝓻𝓽 (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>𝓕𝓾𝓮𝓵 𝓯𝓸𝓻 𝔂𝓸𝓾𝓻 𝓹𝓪𝓼𝓼𝓲𝓸𝓷, 𝔀𝓪𝓻𝓶𝓽𝓱 𝓯𝓸𝓻 𝔂𝓸𝓾𝓻 𝓭𝓪𝔂.</h1>
+    <p>𝓕𝓲𝓷𝓭 𝔂𝓸𝓾𝓻 𝓷𝓮𝔀 𝓭𝓪𝓲𝓵𝔂 𝓯𝓪𝓿𝓸𝓻𝓲𝓽𝓮—𝓮𝔁𝓹𝓵𝓸𝓻𝓮 𝓸𝓾𝓻 𝓶𝓮𝓷𝓾.</p>
+    <a href="#menu" class="btn">𝓥𝓲𝓮𝔀 𝓜𝓮𝓷𝓾</a>
+  </section>
+
+  <!-- About Section -->
+   <main id="about">
+   <div class="about-container">
+  <div class="detail">
+    <h2>𝓐𝓫𝓸𝓾𝓽 𝓾𝓼</h2>
+    <p>𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 ~𝓒𝓪𝓹𝓹𝓾𝓬𝓬𝓲𝓷𝓸 𝓔𝔁𝓹𝓻𝓮𝓼𝓼~, 𝔀𝓱𝓮𝓻𝓮 𝔀𝓸𝓻𝓵𝓭-𝓬𝓵𝓪𝓼𝓼 𝓬𝓸𝓯𝓯𝓮𝓮 𝓶𝓮𝓮𝓽𝓼
+         𝓽𝓱𝓮 𝓹𝓪𝓬𝓮 𝓸𝓯 𝔂𝓸𝓾𝓻 𝓭𝓪𝔂. <br> 𝓦𝓮 𝔀𝓮𝓻𝓮 𝓫𝓾𝓲𝓵𝓽 𝓸𝓷 𝓪 𝓼𝓲𝓶𝓹𝓵𝓮 𝓹𝓻𝓮𝓶𝓲𝓼𝓮: 𝔂𝓸𝓾 𝓼𝓱𝓸𝓾𝓵𝓭𝓷’𝓽 𝓱𝓪𝓿𝓮 𝓽𝓸 𝓬𝓱𝓸𝓸𝓼𝓮 𝓫𝓮𝓽𝔀𝓮𝓮𝓷 𝓮𝔁𝓬𝓮𝓹𝓽𝓲𝓸𝓷𝓪𝓵, <br> 𝓪𝓻𝓽𝓲𝓼𝓪𝓷𝓪𝓵 𝓬𝓸𝓯𝓯𝓮𝓮 𝓪𝓷𝓭 𝓪 𝓺𝓾𝓲𝓬𝓴, 𝓼𝓮𝓪𝓶𝓵𝓮𝓼𝓼 𝓶𝓸𝓻𝓷𝓲𝓷𝓰 𝓻𝓸𝓾𝓽𝓲𝓷𝓮.
+
+        𝓦𝓱𝓮𝓽𝓱𝓮𝓻 𝔂𝓸𝓾’𝓻𝓮 𝓼𝔀𝓲𝓷𝓰𝓲𝓷𝓰 𝓫𝔂 𝓯𝓸𝓻 𝓪 𝓼𝔀𝓲𝓯𝓽 <br> 𝓶𝓲𝓭-𝓭𝓪𝔂 𝓹𝓲𝓬𝓴-𝓶𝓮-𝓾𝓹 𝓸𝓻 𝓼𝓮𝓽𝓽𝓵𝓲𝓷𝓰
+         𝓲𝓷𝓽𝓸 𝓪 𝓬𝓸𝔃𝔂 <br> 𝓬𝓸𝓻𝓷𝓮𝓻 𝓽𝓸 𝓬𝓪𝓽𝓬𝓱 𝔂𝓸𝓾𝓻 𝓫𝓻𝓮𝓪𝓽𝓱, 𝔀𝓮 𝓬𝓻𝓪𝓯𝓽 𝓮𝓿𝓮𝓻𝔂 𝓬𝓾𝓹 <br> 𝔀𝓲𝓽𝓱 𝓲𝓷𝓽𝓮𝓷𝓽𝓲𝓸𝓷. 𝓕𝓻𝓸𝓶 𝓸𝓾𝓻
+          𝓼𝓲𝓰𝓷𝓪𝓽𝓾𝓻𝓮 𝓻𝓲𝓬𝓱, 𝓿𝓮𝓵𝓿𝓮𝓽𝔂 𝓮𝓼𝓹𝓻𝓮𝓼𝓼𝓸 𝓫𝓵𝓮𝓷𝓭𝓼 𝓽𝓸 𝓸𝓾𝓻 𝓯𝓻𝓮𝓼𝓱, <br> 𝓭𝓪𝓲𝓵𝔂-𝓫𝓪𝓴𝓮𝓭 𝓹𝓪𝓼𝓽𝓻𝓲𝓮𝓼, 𝓮𝓿𝓮𝓻𝔂 𝓭𝓮𝓽𝓪𝓲𝓵 𝓲𝓼 𝓭𝓮𝓼𝓲𝓰𝓷𝓮𝓭 𝓽𝓸 𝓰𝓲𝓿𝓮 <br> 𝔂𝓸𝓾 𝓪 𝓶𝓸𝓶𝓮𝓷𝓽
+           𝓸𝓯 𝓹𝓾𝓻𝓮 𝓺𝓾𝓪𝓵𝓲𝓽𝔂 𝓸𝓷 𝓽𝓱𝓮 𝓰𝓸.
+
+        𝓕𝓪𝓼𝓽 𝔀𝓱𝓮𝓷 𝔂𝓸𝓾 𝓷𝓮𝓮𝓭 𝓲𝓽, <br> 𝔀𝓪𝓻𝓶 𝔀𝓱𝓮𝓷 𝔂𝓸𝓾 𝓼𝓽𝓪𝔂. 𝓢𝓽𝓮𝓹 𝓾𝓹, <br>
+         𝓸𝓻𝓭𝓮𝓻 𝔂𝓸𝓾𝓻 𝓯𝓪𝓿𝓸𝓻𝓲𝓽𝓮, 𝓪𝓷𝓭 𝓵𝓮𝓽 𝓾𝓼 𝓯𝓾𝓮𝓵 𝔂𝓸𝓾𝓻 𝓳𝓸𝓾𝓻𝓷𝓮𝔂.</p>
+  </div>
+  <img src="Imagesss/Coffee.webp" alt="About Me" class="about-image">
+  </div>
+  </main>
+
+
+  <!-- Menu Section -->
+  <main id="menu" class="container">
+    <h2>𝓞𝓾𝓻 𝓜𝓮𝓷𝓾</h2>
+    <h2>~𝓓𝓻𝓲𝓷𝓴𝓼~</h2>
+    <div class="menu-grid" id="menu-grid">
+      <!-- Injected dynamically via Coffee_shop.js -->
+    </div>
+  </main>
+   
+   <!--Breakfast Snacks Section-->
+    <main id="snacks" class="box">
+    <h2>~𝓢𝓷𝓪𝓬𝓴𝓼~</h2>
+    <div class="snacks-grid" id="snacks-grid">
+      <!-- Injected dynamically via Coffee_shop.js -->
+    </div>
+  </main>
+
+  <main id="contact" class="contact">
+    <h2>𝓒𝓸𝓷𝓽𝓪𝓬𝓽 𝓤𝓼</h2>
+    <p>
+      𝓗𝓪𝓿𝓮 𝓪 𝓺𝓾𝓮𝓼𝓽𝓲𝓸𝓷, 𝓪 𝓬𝓪𝓽𝓮𝓻𝓲𝓷𝓰 𝓲𝓷𝓺𝓾𝓲𝓻𝔂, 𝓸𝓻 𝓳𝓾𝓼𝓽 𝔀𝓪𝓷𝓽 𝓽𝓸 𝓼𝓪𝔂 𝓱𝓮𝓵𝓵𝓸? 𝓦𝓮’𝓭 𝓵𝓸𝓿𝓮 𝓽𝓸 𝓱𝓮𝓪𝓻 𝓯𝓻𝓸𝓶 𝔂𝓸𝓾. <br>
+      𝓢𝓮𝓷𝓭 𝓤𝓼 𝓪 𝓜𝓮𝓼𝓼𝓪𝓰𝓮
+    </p>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <textarea placeholder="Your Message" rows="4" required></textarea><br>
+      <button type="submit">𝓢𝓮𝓷𝓭 𝓶𝓮𝓼𝓼𝓪𝓰𝓮</button><br>
+    </form>
+  </main>
+
+  <!-- Shopping Cart Slide-out Panel -->
+  <aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button class="close-btn" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Cart items rendered via Coffee_shop.js -->
+    </div>
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total:</span>
+        <span id="cart-total">#0.00</span>
+      </div>
+      <button class="checkout-btn" onclick="checkout()">Place Pickup Order</button>
+    </div>
+  </aside>
+
+  <script src="Coffee shop.js"></script>
+</body>
+</html>
